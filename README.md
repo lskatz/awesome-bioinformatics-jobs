@@ -93,3 +93,7 @@ Help wanted: academia
 ### France
 
 * [SFBI](https://www.sfbi.fr/)
+
+### Vietnam
+
+* [Health Vietnam Healthcare Jobs](https://healthvietnam.com/jobs) - Vietnam hospital, clinic, pharma, and public-health job directory (3,400+ listings) with a zero-auth Remote MCP endpoint.
