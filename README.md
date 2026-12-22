@@ -42,6 +42,7 @@ _NOTE_: This list does not reflect any personal or professional bias or opinions
 ## AI-assisted job search
 
 * [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) - AI-assisted job-search workflow for searching career portals and drafting tailored cover letters and CVs.
+* [Firecrawl Alexandria (Jobs & Recruiting)](https://alexandria.firecrawl.dev/categories/jobs) - Search live employer job boards and recruiting data providers alongside Firecrawl Search and Scrape (`firecrawl-job-postings` skill) through one API, MCP, or CLI.
 * [U.S. State Job Portals](https://github.com/mdperry/us-state-job-portals) - Claude Code skills for searching 34 state government job boards, including public health agencies.
 
 ## Fellowships
