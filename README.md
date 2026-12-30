@@ -19,7 +19,7 @@ _NOTE_: This list does not reflect any personal or professional bias or opinions
 <!-- CONTRIBUTING TIP: Add broad bioinformatics job boards, professional societies, and general aggregators here.
      Sub-sections (###) for specific employer types (e.g. "Contracting companies") are welcome.
      Keep entries in alphabetical order and use HTTPS URLs. -->
-* [AITraining.jobs](https://aitraining.jobs/roles/biology) - Remote contract AI-evaluation and benchmark-authoring roles for computational biologists, bioinformaticians, and biostatisticians.
+* [AITraining.jobs](https://aitraining.jobs/ai-training-jobs-for-biologists) - Remote contract AI-evaluation and benchmark-authoring roles for computational biologists, bioinformaticians, and biostatisticians.
 * [PHEC](https://apps.sph.emory.edu/PHEC) - Emory University's Public Health Employment Connection.
 * [ISCB](https://www.iscb.org/) - International Society for Computational Biology.
 * [bioinformatics.org](https://www.bioinformatics.org/jobs)
