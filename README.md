@@ -51,6 +51,7 @@ _NOTE_: This list does not reflect any personal or professional bias or opinions
      Keep entries in alphabetical order. -->
 * [APHL-CDC Bioinformatics Fellowship](https://www.aphl.org/fellowships/pages/bioinformatics.aspx)
 * [CDC EFMS](https://cdc-efms.powerappsportals.us/) - CDC's Electronic Fellowship Management System for browsing and applying to CDC fellowship and training opportunities.
+* [Labweave Paid Summer 2027 Research & Host Labs](https://labweave.co/labs/join/summer#field=computational-biology) - Primary-source verified paid summer research programs in the US and Europe with deadlines, stipends, week-commitment filters, importable `.ics` calendars, and host research labs.
 * [ORISE](https://orise.orau.gov/cdc) - Fellowships funded by Oak Ridge National Labs.
 
 ## Subfields
